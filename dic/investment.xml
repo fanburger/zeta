@@ -13,32 +13,80 @@
         <zh>投资逻辑和理念：</zh>
     </entry>
     <entry key="investment_1_description">
-        <en>such as data-driven models, market neutral strategies, etc.</en>
-        <zh>如基于数据驱动的模型、市场中性策略等。</zh>
+        <en>At ZETA, we employ a comprehensive investment approach that combines quantitative analysis with advanced machine learning techniques. Our investment philosophy is rooted in data-driven decision making, market neutrality, and statistical arbitrage to deliver consistent returns regardless of market conditions.</en>
+        <zh>在ZETA，我们采用综合投资方法，结合量化分析和先进的机器学习技术。我们的投资理念植根于数据驱动决策、市场中性策略和统计套利，旨在无论市场状况如何都能提供稳定的回报。</zh>
+    </entry>
+    <entry key="investment_1_point1">
+        <en>Data-Driven Models: Our strategies are built on robust statistical models and extensive historical data analysis.</en>
+        <zh>数据驱动模型：我们的策略建立在强大的统计模型和大量历史数据分析基础上。</zh>
+    </entry>
+    <entry key="investment_1_point2">
+        <en>Market Neutrality: We maintain balanced exposure across various market segments to minimize directional risk.</en>
+        <zh>市场中性：我们在各个市场领域保持平衡敞口，最大限度地降低方向性风险。</zh>
+    </entry>
+    <entry key="investment_1_point3">
+        <en>Continuous Optimization: Our algorithms undergo constant refinement based on performance metrics and changing market dynamics.</en>
+        <zh>持续优化：我们的算法基于性能指标和不断变化的市场动态进行持续改进。</zh>
     </entry>
     <entry key="investment_2_subheading">
         <en>Strategy classification:</en>
         <zh>策略分类：</zh>
     </entry>
     <entry key="investment_2_description">
-        <en>Main strategies such as trend tracking, arbitrage trading, and intraday high-frequency trading.</en>
-        <zh>趋势跟踪、套利交易、日内高频交易等主要策略。</zh>
+        <en>ZETA deploys a diverse range of trading strategies across multiple asset classes and timeframes. Our multi-strategy approach allows us to capitalize on various market inefficiencies while maintaining risk diversification.</en>
+        <zh>ZETA在多种资产类别和时间框架内部署各种交易策略。我们的多策略方法使我们能够利用各种市场低效率，同时保持风险分散。</zh>
+    </entry>
+    <entry key="investment_2_point1">
+        <en>Trend Following: Algorithmic systems that identify and capitalize on medium to long-term market movements.</en>
+        <zh>趋势跟踪：能够识别并利用中长期市场走势的算法系统。</zh>
+    </entry>
+    <entry key="investment_2_point2">
+        <en>Arbitrage Trading: Exploiting price discrepancies across related assets, markets, or exchanges.</en>
+        <zh>套利交易：利用相关资产、市场或交易所之间的价格差异。</zh>
+    </entry>
+    <entry key="investment_2_point3">
+        <en>Intraday High-Frequency Trading: Capturing micro-market inefficiencies through high-speed execution systems.</en>
+        <zh>日内高频交易：通过高速执行系统捕捉微观市场低效率。</zh>
     </entry>
     <entry key="investment_3_subheading">
         <en>Risk control mechanism:</en>
         <zh>风险控制机制：</zh>
     </entry>
     <entry key="investment_3_description">
-        <en>How to reduce the risks caused by market fluctuations through scientific methods.</en>
-        <zh>如何通过科学方法降低市场波动带来的风险。</zh>
+        <en>Risk management is at the core of our investment process. We employ a multilayered risk control framework that combines automated systems with human oversight to protect capital during volatile market conditions.</en>
+        <zh>风险管理是我们投资流程的核心。我们采用多层风险控制框架，结合自动化系统和人工监督，在波动的市场条件下保护资本。</zh>
+    </entry>
+    <entry key="investment_3_point1">
+        <en>Position Sizing and Limits: Sophisticated algorithms dynamically adjust exposure based on volatility and correlation metrics.</en>
+        <zh>头寸规模和限制：复杂的算法根据波动性和相关性指标动态调整风险敞口。</zh>
+    </entry>
+    <entry key="investment_3_point2">
+        <en>Real-time Monitoring: Advanced systems track portfolio performance and market conditions 24/7, triggering automated risk reduction when necessary.</en>
+        <zh>实时监控：先进的系统全天候跟踪投资组合表现和市场状况，必要时触发自动风险降低措施。</zh>
+    </entry>
+    <entry key="investment_3_point3">
+        <en>Stress Testing: Regular simulation of extreme market scenarios to ensure portfolio resilience under adverse conditions.</en>
+        <zh>压力测试：定期模拟极端市场情景，确保投资组合在不利条件下具有韧性。</zh>
     </entry>
     <entry key="investment_4_subheading">
         <en>Historical performance</en>
         <zh>历史表现：</zh>
     </entry>
     <entry key="investment_4_description">
-        <en>Use charts or data to demonstrate the long-term effects of strategies (compliant).</en>
-        <zh>用图表或数据展示策略的长期效果（需合规）。</zh>
+        <en>Our investment strategies have demonstrated consistent performance across various market cycles. While past performance is not indicative of future results, our disciplined approach has yielded competitive risk-adjusted returns over time.</en>
+        <zh>我们的投资策略在各种市场周期中展现出稳定的表现。虽然过去的业绩并不代表未来的结果，但我们规范的方法随着时间推移产生了具有竞争力的风险调整回报。</zh>
+    </entry>
+    <entry key="investment_4_point1">
+        <en>Consistent Returns: Our strategies aim to deliver steady performance with lower volatility than traditional investments.</en>
+        <zh>稳定回报：我们的策略旨在提供稳定的表现，波动性低于传统投资。</zh>
+    </entry>
+    <entry key="investment_4_point2">
+        <en>Drawdown Control: Historically limited maximum drawdowns through effective risk management.</en>
+        <zh>回撤控制：通过有效的风险管理历史上限制了最大回撤。</zh>
+    </entry>
+    <entry key="investment_4_point3">
+        <en>Market Independence: Performance metrics demonstrate low correlation to major market indices.</en>
+        <zh>市场独立性：表现指标显示与主要市场指数的低相关性。</zh>
     </entry>
     <entry key="Main">
         <en>Main</en>

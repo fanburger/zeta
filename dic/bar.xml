@@ -32,4 +32,17 @@
         <en>Contact</en>
         <zh>联系我们</zh>
     </entry>
+
+    <entry key="terms">
+        <en>Terms &amp; Conditions</en>
+        <zh>条款和条件</zh>
+    </entry>
+    <entry key="privacy">
+        <en>Privacy Policy</en>
+        <zh>隐私政策</zh>
+    </entry>
+    <entry key="Creating">
+        <en>Creating lasting value through innovative solutions and professional services</en>
+        <zh>通过创新解决方案和专业服务创造持久价值</zh>
+    </entry>
 </dictionary>

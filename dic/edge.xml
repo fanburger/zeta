@@ -17,21 +17,41 @@
         <en>Content</en>
         <zh>内容</zh>
     </entry>
+    <!-- 技术领先性 -->
+    <entry key="content-item-1-title">
+        <en>Technological leadership</en>
+        <zh>技术领先性</zh>
+    </entry>
     <entry key="content-item-1">
-        <en>Technological leadership: High-frequency trading systems, intraday trading models, and algorithm optimization capabilities.</en>
-        <zh>技术领先性：如高频交易系统、日内交易模型、算法优化能力。</zh>
+        <en>Our proprietary trading models utilize advanced technology, while our algorithm optimization capabilities continuously improve execution quality through machine learning-based parameter tuning.</en>
+        <zh>我们自主研发的交易模型采用先进的技术，同时我们的算法优化能力通过基于机器学习的参数调整不断提高执行质量。</zh>
+    </entry>
+    <!-- 风险管理能力 -->
+    <entry key="content-item-2-title">
+        <en>Risk management</en>
+        <zh>风险管理能力</zh>
     </entry>
     <entry key="content-item-2">
-        <en>Risk management: Showcase your emphasis on risk control (e.g., max drawdown in four years not exceeding 20%).</en>
-        <zh>风险管理能力：展示您对风险控制的重视（如四年最大回撤不超过20%）。</zh>
+        <en>Our comprehensive risk control framework has proven its effectiveness with a maximum drawdown not exceeding 20% over the past four years, even during extreme market conditions.</en>
+        <zh>我们全面的风险控制框架已证明其有效性，过去四年即使在极端市场条件下，最大回撤也不超过20%。</zh>
+    </entry>
+    <!-- 数据驱动决策 -->
+    <entry key="content-item-3-title">
+        <en>Data-driven decisions</en>
+        <zh>数据驱动决策</zh>
     </entry>
     <entry key="content-item-3">
-        <en>Data-driven decisions: How big data analysis and machine learning improve strategies.</en>
-        <zh>数据驱动决策：如何通过大数据分析和机器学习提升策略。</zh>
+        <en>Our machine learning models continuously adapt to evolving market dynamics, significantly improving prediction accuracy compared to traditional statistical methods.</en>
+        <zh>我们的机器学习模型不断适应不断变化的市场动态，与传统统计方法相比，预测准确性有较大提升。</zh>
+    </entry>
+    <!-- 全球视野 -->
+    <entry key="content-item-4-title">
+        <en>Global perspective</en>
+        <zh>全球视野</zh>
     </entry>
     <entry key="content-item-4">
-        <en>Global perspective: How dual offices in Hong Kong and Shanghai support both global and localized investment strategies.</en>
-        <zh>全球视野：香港和上海的双办公室如何支持全球化和本地化的投资策略。</zh>
+        <en>Our dual-office structure with teams in Hong Kong and Shanghai provides 24/7 market coverage while maintaining a global investment vision, capturing unique arbitrage opportunities between Eastern and Western markets during different trading sessions.</en>
+        <zh>我们在香港和上海设有团队的双办公室结构提供全天候市场覆盖，同时保持全球投资视野，在不同交易时段捕捉东西方市场之间的独特交易机会。</zh>
     </entry>
     <entry key="Main">
         <en>Main</en>

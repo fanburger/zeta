@@ -92,4 +92,52 @@
         <en>Creating lasting value through innovative solutions and professional services</en>
         <zh>通过创新解决方案和专业服务创造持久价值</zh>
     </entry>
+    <entry key="Creating">
+        <en>Creating lasting value through innovative solutions and professional services</en>
+        <zh>通过创新解决方案和专业服务创造持久价值</zh>
+    </entry>
+    <entry key="nav_home">
+        <en>Home</en>
+        <zh>首页</zh>
+    </entry>
+    <entry key="nav_about">
+        <en>About</en>
+        <zh>关于</zh>
+    </entry>
+    <entry key="nav_services">
+        <en>Services</en>
+        <zh>服务</zh>
+    </entry>
+    <entry key="nav_products">
+        <en>Products</en>
+        <zh>产品</zh>
+    </entry>
+    <entry key="nav_edge">
+        <en>Edge</en>
+        <zh>优势</zh>
+    </entry>
+    <entry key="nav_investment">
+        <en>Investment</en>
+        <zh>投资策略</zh>
+    </entry>
+    <entry key="nav_partnership">
+        <en>Partnership</en>
+        <zh>合作机会</zh>
+    </entry>
+    <entry key="nav_contact">
+        <en>Contact</en>
+        <zh>联系我们</zh>
+    </entry>
+    <entry key="nav_works">
+        <en>Products</en>
+        <zh>产品</zh>
+    </entry>
+    <entry key="nav_terms">
+        <en>Terms &amp; Conditions</en>
+        <zh>条款 &amp; 条件</zh>
+    </entry>
+    <entry key="nav_privacy">
+        <en>Privacy Policy</en>
+        <zh>隐私策略</zh>
+    </entry>
 </dictionary>
