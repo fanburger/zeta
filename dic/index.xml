@@ -70,7 +70,7 @@
     </entry>
     <entry key="SERVICES_heading">
         <en>SERVICES</en>
-        <zh>服务</zh>
+        <zh>我们的服务</zh>
     </entry>
     <entry key="trust_estate_title">
         <en>Trust and Estate Planning Coordination</en>
@@ -125,17 +125,26 @@
         <zh>我们的故事</zh>
     </entry>
     <entry key="View Work">
-        <en>View Work</en>
-        <zh>查看作品</zh>
+        <en>Detial</en>
+        <zh>详细了解</zh>
     </entry>
     <entry key="Products_heading">
-        <en>Products</en>
-        <zh>产品</zh>
+        <en>Our Products</en>
+        <zh>我们的产品</zh>
     </entry>
-    <entry key="Design">
-        <en>Design</en>
-        <zh>设计</zh>
+    <entry key="products_tag1">
+        <en>Crypto</en>
+        <zh>加密货币</zh>
     </entry>
+    <entry key="products_tag2">
+        <en>Futures in Mainland China</en>
+        <zh>大陆期货交易</zh>
+    </entry>
+    <entry key="products_tag3">
+        <en>Global External Investments</en>
+        <zh>资金外投</zh>
+    </entry>
+
     <entry key="Development">
         <en>Development</en>
         <zh>建立</zh>
@@ -144,6 +153,70 @@
         <en>Our Edge</en>
         <zh>我们的优势</zh>
     </entry>
+
+    <entry key="edge_heading">
+        <en>Our Edge</en>
+        <zh>我们的优势</zh>
+    </entry>
+    <entry key="edge_tag1">
+        <en>Advanced Technology</en>
+        <zh>技术领先</zh>
+    </entry>
+    <entry key="edge_tag2">
+        <en>Risk Management</en>
+        <zh>风险管理</zh>
+    </entry>
+    <entry key="edge_tag3">
+        <en>Data-Driven</en>
+        <zh>数据驱动</zh>
+    </entry>
+    <entry key="edge_tag4">
+        <en>Global Vision</en>
+        <zh>全球视野</zh>
+    </entry>
+
+    <entry key="Investment">
+        <en>Investment Strategies</en>
+        <zh>投资策略</zh>
+    </entry>
+    <entry key="investment_heading">
+        <en>Investment Strategies</en>
+        <zh>投资策略</zh>
+    </entry>
+    <entry key="investment_tag1">
+        <en>Data-Driven Models</en>
+        <zh>数据驱动模型</zh>
+    </entry>
+    <entry key="investment_tag2">
+        <en>Trading Strategies</en>
+        <zh>交易策略</zh>
+    </entry>
+    <entry key="investment_tag3">
+        <en>Risk Control</en>
+        <zh>风险控制</zh>
+    </entry>
+
+    <entry key="Partnership">
+        <en>Partnership Opportunities</en>
+        <zh>合作机会</zh>
+    </entry>
+    <entry key="partnership_heading">
+        <en>Partnership Opportunities</en>
+        <zh>合作机会</zh>
+    </entry>
+    <entry key="partnership_tag1">
+        <en>Joint Investment</en>
+        <zh>联合投资</zh>
+    </entry>
+    <entry key="partnership_tag2">
+        <en>Technical Cooperation</en>
+        <zh>技术合作</zh>
+    </entry>
+    <entry key="partnership_tag3">
+        <en>Strategic Development</en>
+        <zh>策略开发</zh>
+    </entry>
+
     <entry key="UI/UX">
         <en>UI/UX</en>
         <zh>用户界面/用户体验</zh>
@@ -151,14 +224,6 @@
     <entry key="Branding">
         <en>Branding</en>
         <zh>品牌</zh>
-    </entry>
-    <entry key="Investment">
-        <en>Investment Strategies</en>
-        <zh>投资策略</zh>
-    </entry>
-    <entry key="Partnership">
-        <en>Partnership Opportunities</en>
-        <zh>合作机会</zh>
     </entry>
     <entry key="about_description">
         <en>Zeta Quantum Capital Limited, established in 2024 in Hong Kong, is a leading asset management firm specializing in quantitative trading, algorithm development, and portfolio management.</en>
@@ -213,7 +278,7 @@
         <zh>设计总监</zh>
     </entry>
     <entry key="Contact">
-        <en>Contact me</en>
+        <en>Contact us</en>
         <zh>联系我们</zh>
     </entry>
     <entry key="GET IN">
@@ -226,7 +291,7 @@
     </entry>
     <entry key="Contact_1">
         <en>Contact</en>
-        <zh>联系</zh>
+        <zh>联系我们</zh>
     </entry>
     <entry key="Main">
         <en>Main</en>
@@ -243,5 +308,49 @@
     <entry key="Creating">
         <en>Creating lasting value through innovative solutions and professional services</en>
         <zh>通过创新解决方案和专业服务创造持久价值</zh>
+    </entry>
+    <entry key="nav_home">
+        <en>Home</en>
+        <zh>首页</zh>
+    </entry>
+    <entry key="nav_about">
+        <en>About</en>
+        <zh>关于</zh>
+    </entry>
+    <entry key="nav_services">
+        <en>Services</en>
+        <zh>服务</zh>
+    </entry>
+    <entry key="nav_products">
+        <en>Products</en>
+        <zh>产品</zh>
+    </entry>
+    <entry key="nav_edge">
+        <en>Edge</en>
+        <zh>优势</zh>
+    </entry>
+    <entry key="nav_investment">
+        <en>Investment</en>
+        <zh>投资策略</zh>
+    </entry>
+    <entry key="nav_partnership">
+        <en>Partnership</en>
+        <zh>合作机会</zh>
+    </entry>
+    <entry key="nav_contact">
+        <en>Contact</en>
+        <zh>联系我们</zh>
+    </entry>
+    <entry key="nav_works">
+        <en>Products</en>
+        <zh>产品</zh>
+    </entry>
+    <entry key="nav_terms">
+        <en>Terms &amp; Conditions</en>
+        <zh>条款 &amp; 条件</zh>
+    </entry>
+    <entry key="nav_privacy">
+        <en>Privacy Policy</en>
+        <zh>隐私策略</zh>
     </entry>
 </dictionary>

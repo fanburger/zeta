@@ -4,19 +4,13 @@
 
 <head>
   <meta charset="utf-8">
-  <title>ZETA</title>
-  <meta
-    content="iDesigner Lite, the portfolio Webflow Template for its intuitive CMS and versatile animations are geared towards enriching the user experience."
-    name="description">
-  <meta content="iDesigner Lite - Webflow HTML website template" property="og:title">
-  <meta
-    content="iDesigner Lite, the portfolio Webflow Template for its intuitive CMS and versatile animations are geared towards enriching the user experience."
-    property="og:description">
+  <title>ZETA - 创新引领未来的量化资本公司</title>
+  <meta content="ZETA是一家专注于量化交易、算法开发和投资组合管理的领先资产管理公司，提供专业的财富管理服务。" name="description">
+  <meta content="ZETA - 创新引领未来的量化资本公司" property="og:title">
+  <meta content="ZETA是一家专注于量化交易、算法开发和投资组合管理的领先资产管理公司，提供专业的财富管理服务。" property="og:description">
   <meta content="images/66ee812c5dfb43eaeafcf002_SEO.png" property="og:image">
-  <meta content="iDesigner Lite - Webflow HTML website template" property="twitter:title">
-  <meta
-    content="iDesigner Lite, the portfolio Webflow Template for its intuitive CMS and versatile animations are geared towards enriching the user experience."
-    property="twitter:description">
+  <meta content="ZETA - 创新引领未来的量化资本公司" property="twitter:title">
+  <meta content="ZETA是一家专注于量化交易、算法开发和投资组合管理的领先资产管理公司，提供专业的财富管理服务。" property="twitter:description">
   <meta content="images/66ee812c5dfb43eaeafcf002_SEO.png" property="twitter:image">
   <meta property="og:type" content="website">
   <meta content="summary_large_image" name="twitter:card">
@@ -57,37 +51,28 @@
     <div class="nav-container w-container">
       <nav role="navigation" class="nav-menu w-nav-menu">
         <div class="nav-link-wrapper">
-          <a href="index.html" aria-current="page" class="nav-link w-nav-link w--current">Home</a>
-          <a href="index.html" id="home-link" aria-current="page"
-            class="nav-link move-down hide-on-tab w-nav-link w--current">首页</a>
+          <a href="index.html" aria-current="page" class="nav-link w-nav-link w--current" data-key="nav_home">Home</a>
         </div>
         <div class="nav-link-wrapper">
-          <a href="about.html" class="nav-link w-nav-link">About</a>
-          <a href="about.html" class="nav-link move-down hide-on-tab w-nav-link">关于</a>
+          <a href="about.html" class="nav-link w-nav-link" data-key="nav_about">About</a>
         </div>
         <div class="nav-link-wrapper">
-          <a href="Services.html" class="nav-link w-nav-link">Services</a>
-          <a href="Services.html" class="nav-link move-down hide-on-tab w-nav-link">服务</a>
+          <a href="Services.html" class="nav-link w-nav-link" data-key="nav_services">Services</a>
         </div>
         <div class="nav-link-wrapper">
-          <a href="products.html" class="nav-link w-nav-link">Products</a>
-          <a href="products.html" class="nav-link move-down hide-on-tab w-nav-link">产品</a>
+          <a href="products.html" class="nav-link w-nav-link" data-key="nav_products">Products</a>
         </div>
         <div class="nav-link-wrapper">
-          <a href="edge.html" class="nav-link w-nav-link">Edge</a>
-          <a href="edge.html" class="nav-link move-down hide-on-tab w-nav-link">优势</a>
+          <a href="edge.html" class="nav-link w-nav-link" data-key="nav_edge">Edge</a>
         </div>
         <div class="nav-link-wrapper">
-          <a href="Investment.html" class="nav-link w-nav-link">Investment</a>
-          <a href="Investment.html" class="nav-link move-down hide-on-tab w-nav-link">投资策略</a>
+          <a href="Investment.html" class="nav-link w-nav-link" data-key="nav_investment">Investment</a>
         </div>
         <div class="nav-link-wrapper">
-          <a href="Partnership.html" class="nav-link w-nav-link">Partnership</a>
-          <a href="Partnership.html" class="nav-link move-down hide-on-tab w-nav-link">合作机会</a>
+          <a href="Partnership.html" class="nav-link w-nav-link" data-key="nav_partnership">Partnership</a>
         </div>
         <div class="nav-link-wrapper">
-          <a href="contact.html" class="nav-link w-nav-link">Contact</a>
-          <a href="contact.html" class="nav-link move-down hide-on-tab w-nav-link">联系我们</a>
+          <a href="contact.html" class="nav-link w-nav-link" data-key="nav_contact">Contact</a>
         </div>
       </nav>
       <div style="position: absolute; top: 10px; right: 10px; background-color: #000408;">
@@ -107,8 +92,8 @@
     <div class="circle"></div>
     <div class="w-layout-blockcontainer container w-container">
       <div class="hero-wrapper">
-        <h5 data-key="index_1_heading" class="heading">Welcome</h5>
-        <h1 data-key="index_2_heading" class="hero-text">ZETA</h1>
+        <h5 data-key="index_1_heading" class="heading"></h5>
+        <h1 data-key="index_2_heading" class="hero-text"></h1>
         <a href="#brands" class="arrow-border-wrapper w-inline-block">
           <div data-w-id="022bdf7a-1da5-487f-e90a-10a13619b2dd" class="icon-wrapper"><img width="Auto" height="Auto"
               alt="arrow up" src="images/arrow_outward.svg" loading="eager"
@@ -117,15 +102,16 @@
       </div>
       <div class="hero-overlay"></div>
     </div>
-    <div data-w-id="769eaa28-9e57-8d2b-bd19-a0fd96681ba3" style="opacity:0" class="spline" data-animation-type="spline"
-      data-spline-url="https://prod.spline.design/fP0LH65i8bXQDQjZ/scene.splinecode">
+    <!-- <div data-w-id="769eaa28-9e57-8d2b-bd19-a0fd96681ba3" style="opacity:0" class="spline" data-animation-type="spline"
+      data-spline-url="https://prod.spline.design/fP0LH65i8bXQDQjZ/scene.splinecode" 
+      data-orbit="false" data-pan="false" data-zoom="false">
       <canvas>
       </canvas>
-    </div>
+    </div> -->
   </section>
 
   <div style="text-align: center; margin-top: 30px; padding: 0 20px;">
-    <h2 data-key="hero_heading" style="font-size: 36px; font-weight: bold;"></h2>
+    <h2 data-key="hero_heading" style="font-size: 36px; font-weight: bold; margin-bottom: 15px;"></h2>
     <p data-key="hero_description" style="font-size: 18px; line-height: 1.6; max-width: 80%; margin: 0 auto;"></p>
   </div>
 
@@ -134,23 +120,18 @@
       <div class="space-7rem"></div>
       <div class="brands-wrapper">
         <div class="brands-grid slide-up-animation">
-          <div class="logos-wrapper"><img width="Auto" height="Auto" alt="brand logo" src="images/load.png"
+          <div class="logos-wrapper"><img width="Auto" height="Auto" alt="ZETA Quantum" src="images/load.png"
               loading="eager"></div>
-          <div class="logos-wrapper"><img loading="eager" src="images/logowithname3.png" alt="brand logo"></div>
-          <div class="logos-wrapper"><img loading="eager" src="images/logowithname2.png" alt="brand logo"></div>
-          <div class="logos-wrapper"><img loading="eager" src="images/logowithname1.png" alt="brand logo"></div>
+          <div class="logos-wrapper"><img loading="eager" src="images/logowithname3.png" alt="量化交易"></div>
+          <div class="logos-wrapper"><img loading="eager" src="images/logowithname2.png" alt="算法开发"></div>
+          <div class="logos-wrapper"><img loading="eager" src="images/logowithname1.png" alt="投资管理"></div>
         </div>
-        <!-- <div class="brands-grid slide-up-animation">
-          <div class="logos-wrapper"><img loading="eager" src="images/logowithname1.png" alt="brand logo"></div>
-          <div class="logos-wrapper"><img loading="eager" src="images/logowithname2.png" alt="brand logo"></div>
-          <div class="logos-wrapper"><img loading="eager" src="images/logowithname3.png" alt="brand logo"></div>
-          <div class="logos-wrapper"><img width="Auto" height="Auto" alt="brand logo" src="images/load.png"
-              loading="eager"></div>
-        </div> -->
+
       </div>
       <div class="space-7rem"></div>
     </div>
   </section>
+
   <section class="section">
     <div class="w-layout-blockcontainer container padding-4-5rem w-container">
       <div class="services-flex">
@@ -160,7 +141,7 @@
               <div class="services-icon"><img sizes="(max-width: 991px) 80px, 6vw"
                   srcset="images/Sticker-Mockup-p-500.jpg 500w, images/Sticker-Mockup-p-800.jpg 800w, images/Sticker-Mockup-p-1080.jpg 1080w, images/Sticker-Mockup.jpg 1440w"
                   alt="sticker mock up" src="images/Sticker-Mockup.jpg" loading="lazy" class="services-image">
-                </div>
+              </div>
               <h4 data-key="personal_wealth_title" class="caps"></h4>
             </div>
             <div class="services-text-block">
@@ -182,8 +163,8 @@
           <div class="services-card">
             <div class="services-title-flex">
               <div class="services-icon"><img sizes="(max-width: 991px) 80px, 6vw"
-                srcset="images/Sticker-Mockup-p-500.jpg 500w, images/Sticker-Mockup-p-800.jpg 800w, images/Sticker-Mockup-p-1080.jpg 1080w, images/Sticker-Mockup.jpg 1440w"
-                alt="sticker mock up" src="images/Sticker-Mockup.jpg" loading="lazy" class="services-image">
+                  srcset="images/Sticker-Mockup-p-500.jpg 500w, images/Sticker-Mockup-p-800.jpg 800w, images/Sticker-Mockup-p-1080.jpg 1080w, images/Sticker-Mockup.jpg 1440w"
+                  alt="sticker mock up" src="images/Sticker-Mockup.jpg" loading="lazy" class="services-image">
               </div>
               <h4 data-key="family_legacy_title" class="caps"></h4>
             </div>
@@ -206,8 +187,8 @@
           <div class="services-card">
             <div class="services-title-flex">
               <div class="services-icon"><img sizes="(max-width: 991px) 80px, 6vw"
-                srcset="images/Sticker-Mockup-p-500.jpg 500w, images/Sticker-Mockup-p-800.jpg 800w, images/Sticker-Mockup-p-1080.jpg 1080w, images/Sticker-Mockup.jpg 1440w"
-                alt="sticker mock up" src="images/Sticker-Mockup.jpg" loading="lazy" class="services-image">
+                  srcset="images/Sticker-Mockup-p-500.jpg 500w, images/Sticker-Mockup-p-800.jpg 800w, images/Sticker-Mockup-p-1080.jpg 1080w, images/Sticker-Mockup.jpg 1440w"
+                  alt="sticker mock up" src="images/Sticker-Mockup.jpg" loading="lazy" class="services-image">
               </div>
               <h4 data-key="wealth_transfer_title" class="caps"></h4>
             </div>
@@ -230,8 +211,8 @@
         </div>
 
         <div class="services-wrapper slide-from-right-animation">
+          <h1 data-key="SERVICES_heading" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;"></h1>
           <h5 data-key="Explore"></h5>
-          <h2 data-key="SERVICES_heading" class="services-title"></h2>
           <div class="services-card">
             <div class="services-title-flex">
               <div class="services-icon"><img sizes="(max-width: 991px) 80px, 6vw"
@@ -279,8 +260,8 @@
           <div class="services-card">
             <div class="services-title-flex">
               <div class="services-icon"><img sizes="(max-width: 991px) 80px, 6vw"
-                srcset="images/CreativeDesignStudioX-p-500.jpg 500w, images/CreativeDesignStudioX-p-800.jpg 800w, images/CreativeDesignStudioX-p-1080.jpg 1080w, images/CreativeDesignStudioX.jpg 1440w"
-                alt="" src="images/CreativeDesignStudioX.jpg" loading="lazy" class="services-image"></div>
+                  srcset="images/CreativeDesignStudioX-p-500.jpg 500w, images/CreativeDesignStudioX-p-800.jpg 800w, images/CreativeDesignStudioX-p-1080.jpg 1080w, images/CreativeDesignStudioX.jpg 1440w"
+                  alt="" src="images/CreativeDesignStudioX.jpg" loading="lazy" class="services-image"></div>
               <h4 data-key="financial_reporting_title" class="caps"></h4>
             </div>
             <div class="services-text-block">
@@ -323,22 +304,25 @@
           <div class="works-block">
             <a href="products.html" class="works-link-wrapper w-inline-block"> <!-- 指向本地HTML页面 -->
               <div class="works-icon-wrapper">
-                <h5 data-key="View Work" class="works-hover">View Work</h5>
+                <h5 data-key="View Work" class="works-hover"></h5>
               </div>
               <div class="works-image-wrapper">
                 <img loading="eager" height="" alt="Tech Project" src="images/index1.png" class="parallax-image">
               </div>
             </a>
             <div class="works-text-block">
-              <h3 data-key="index_2_heading" class="caps"></h3> <!-- 静态标题 -->
+              <h3 data-key="Products_heading" class="caps"></h3> <!-- 静态标题 -->
               <div class="works-flex">
                 <div class="works-badge">
-                  <h5 data-key="index_2_heading"></h5> <!-- 静态标签 -->
+                  <h5 data-key="products_tag1"></h5> <!-- 静态标签 -->
                 </div>
                 <div class="works-badge">
-                  <h5 data-key="index_2_heading"></h5> <!-- 静态标签 -->
+                  <h5 data-key="products_tag2"></h5> <!-- 静态标签 -->
                 </div>
-              </div>
+                <div class="works-badge">
+                  <h5 data-key="products_tag3"></h5> <!-- 静态标签 -->
+                </div>
+              </div>  
             </div>
           </div>
           <!-- 第二个项目 -->
@@ -348,17 +332,21 @@
                 <h5 data-key="View Work" class="works-hover"></h5>
               </div>
               <div class="works-image-wrapper">
-                <img loading="eager" height="" alt="Design Project" src="images/index2.png" class="parallax-image">
+                <img loading="eager" height="" alt="Our Edge" src="images/index2.png" class="parallax-image">
               </div>
             </a>
             <div class="works-text-block">
-              <h3 data-key="Our Edge" class="caps"></h3> <!-- 静态标题 -->
+              <h3 data-key="edge_heading" class="caps"></h3>
               <div class="works-flex">
                 <div class="works-badge">
-                  <h5 data-key="UI/UX"></h5> <!-- 静态标签 -->
+                  <h5 data-key="edge_tag1"></h5>
+                </div>
+
+                <div class="works-badge">
+                  <h5 data-key="edge_tag3"></h5>
                 </div>
                 <div class="works-badge">
-                  <h5 data-key="Branding"></h5> <!-- 静态标签 -->
+                  <h5 data-key="edge_tag4"></h5>
                 </div>
               </div>
             </div>
@@ -370,17 +358,20 @@
                 <h5 data-key="View Work" class="works-hover"></h5>
               </div>
               <div class="works-image-wrapper">
-                <img loading="eager" height="" alt="Design Project" src="images/index3.png" class="parallax-image">
+                <img loading="eager" height="" alt="Investment Strategies" src="images/index3.png" class="parallax-image">
               </div>
             </a>
             <div class="works-text-block">
-              <h3 data-key="Investment" class="caps"></h3> <!-- 静态标题 -->
+              <h3 data-key="investment_heading" class="caps"></h3>
               <div class="works-flex">
                 <div class="works-badge">
-                  <h5 data-key="UI/UX"></h5> <!-- 静态标签 -->
+                  <h5 data-key="investment_tag1"></h5>
                 </div>
                 <div class="works-badge">
-                  <h5 data-key="Branding"></h5> <!-- 静态标签 -->
+                  <h5 data-key="investment_tag2"></h5>
+                </div>
+                <div class="works-badge">
+                  <h5 data-key="investment_tag3"></h5>
                 </div>
               </div>
             </div>
@@ -392,17 +383,20 @@
                 <h5 data-key="View Work" class="works-hover"></h5>
               </div>
               <div class="works-image-wrapper">
-                <img loading="eager" height="" alt="Design Project" src="images/index4.png" class="parallax-image">
+                <img loading="eager" height="" alt="Partnership Opportunities" src="images/index4.png" class="parallax-image">
               </div>
             </a>
             <div class="works-text-block">
-              <h3 data-key="Partnership" class="caps"></h3> <!-- 静态标题 -->
+              <h3 data-key="partnership_heading" class="caps"></h3>
               <div class="works-flex">
                 <div class="works-badge">
-                  <h5 data-key="UI/UX"></h5> <!-- 静态标签 -->
+                  <h5 data-key="partnership_tag1"></h5>
                 </div>
                 <div class="works-badge">
-                  <h5 data-key="Branding"></h5> <!-- 静态标签 -->
+                  <h5 data-key="partnership_tag2"></h5>
+                </div>
+                <div class="works-badge">
+                  <h5 data-key="partnership_tag3"></h5>
                 </div>
               </div>
             </div>
@@ -445,14 +439,15 @@
 
   <section class="section">
     <div class="w-layout-blockcontainer container padding-9rem w-container">
-      <div data-delay="4000" data-animation="slide" class="reviews-slider slide-up-animation w-slider"
+      <!-- <div data-delay="4000" data-animation="slide" class="reviews-slider slide-up-animation w-slider"
         data-autoplay="false" data-easing="ease" data-hide-arrows="false" data-disable-swipe="false"
         data-autoplay-limit="0" data-nav-spacing="3" data-duration="500" data-infinite="true">
         <div class="mask w-slider-mask">
           <div class="slide w-slide">
             <div class="reviews-slide"><img width="Auto" height="Auto" alt="" src="images/Quote.svg" loading="lazy">
-              <h4 data-key="team_member_1"></h4><img width="64" height="64" alt="" src="images/index5.png"
-                loading="eager" class="reviews-image">
+              <h4 data-key="team_member_1">With over 15 years of experience in quantitative finance, I lead our team in
+                developing innovative trading strategies that deliver consistent returns.</h4><img width="64"
+                height="64" alt="" src="images/index5.png" loading="eager" class="reviews-image">
               <div class="review-name-block">
                 <h5>John Smith</h5>
                 <h5 data-key="team_member_1_role" class="font-primary"></h5>
@@ -497,7 +492,7 @@
           <div class="reviews-icon w-icon-slider-right"></div>
         </div>
         <div class="slide-nav w-slider-nav w-round"></div>
-      </div>
+      </div> -->
       <div class="space-4rem"></div>
     </div>
   </section>
@@ -506,12 +501,13 @@
       <div data-w-id="6e9750ff-a872-9aa1-2869-bd0dc16b00f1" class="cta-block">
         <div class="cta-text-block">
           <h5 data-key="Contact"></h5>
+          <h2 data-key="TOUCH" data-w-id="6e9750ff-a872-9aa1-2869-bd0dc16b00f9" class="cta-large outline-white"></h2>
           <div class="flex">
             <h2 data-key="GET IN" data-w-id="6e9750ff-a872-9aa1-2869-bd0dc16b00f6" class="cta-large"></h2><img
               data-w-id="6e9750ff-a872-9aa1-2869-bd0dc16b00f8" loading="eager" alt="icon" src="images/arrow_out.svg"
               class="arrow-image-small">
           </div>
-          <h2 data-key="TOUCH" data-w-id="6e9750ff-a872-9aa1-2869-bd0dc16b00f9" class="cta-large outline-white"></h2>
+         
         </div>
         <a href="contact.html" data-w-id="3beb919a-4aaa-f885-16a0-1c9b6601a3ec"
           class="button-with-circle-icon button-light w-inline-block">
@@ -552,34 +548,28 @@
           <div class="footer-wrapper">
             <h5 data-key="Main" class="font-white"></h5>
             <div class="footer-link-wrapper">
-              <a href="index.html" aria-current="page" class="footer-link w--current">Home</a>
-              <a href="index.html" aria-current="page" class="footer-link move-down w--current">首页</a>
+              <a href="index.html" aria-current="page" class="footer-link w--current" data-key="nav_home">Home</a>
             </div>
             <div class="footer-link-wrapper">
-              <a href="about.html" class="footer-link">About</a>
-              <a href="about.html" class="footer-link move-down">关于</a>
+              <a href="about.html" class="footer-link" data-key="nav_about">About</a>
             </div>
             <div class="footer-link-wrapper">
-              <a href="works.html" class="footer-link">Works</a>
-              <a href="works.html" class="footer-link move-down">工作</a>
+              <a href="works.html" class="footer-link" data-key="nav_works">Works</a>
             </div>
           </div>
           <div class="footer-wrapper">
             <h5 data-key="Pages" class="font-white">Pages</h5>
             <div class="footer-link-wrapper">
-              <a href="contact.html" class="footer-link">Contact</a>
-              <a href="contact.html" class="footer-link move-down">联系</a>
+              <a href="contact.html" class="footer-link" data-key="nav_contact">Contact</a>
             </div>
             <div class="footer-link-wrapper">
-              <a href="terms-conditions.html" class="footer-link">Terms &amp; Conditions</a>
-              <a href="terms-conditions.html" class="footer-link move-down">条款 &amp; 条件</a>
+              <a href="terms-conditions.html" class="footer-link" data-key="nav_terms">Terms &amp; Conditions</a>
             </div>
             <div class="footer-link-wrapper">
-              <a href="privacy-policy.html" class="footer-link">Privacy Policy</a>
-              <a href="privacy-policy.html" class="footer-link move-down">隐私策略</a>
+              <a href="privacy-policy.html" class="footer-link" data-key="nav_privacy">Privacy Policy</a>
             </div>
           </div>
-          <div class="footer-wrapper">
+          <!-- <div class="footer-wrapper">
             <h5 data-key="Utilities" class="font-white">Utilities</h5>
             <div class="footer-link-wrapper">
               <a href="utilties/style-guide.html" class="footer-link">Style Guide</a>
@@ -597,7 +587,7 @@
               <a href="utilties/changelog.html" class="footer-link">Changelog</a>
               <a href="utilties/changelog.html" class="footer-link move-down">更改日志</a>
             </div>
-          </div>
+          </div> -->
         </div>
       </div>
       <div data-w-id="fa36639f-bc34-8f1a-4024-d0889980784b" class="footer-line"></div>
@@ -629,63 +619,44 @@
             element.textContent = translation.textContent;
           }
         });
-
-
       });
-
-    // fetch('/dic/nav.xml')
-    //   .then(response => response.text())
-    //   .then(data => {
-    //     const parser = new DOMParser();
-    //     const xmlDoc = parser.parseFromString(data, "text/xml");
-
-    //     // Update all elements with data-key
-    //     document.querySelectorAll('[data-key]').forEach(element => {
-    //       const key = element.dataset.key;
-    //       const translation = xmlDoc.querySelector(`entry[key="${key}"] > ${language}`);
-
-    //       if (translation) {
-    //         element.textContent = translation.textContent;
-    //       }
-    //     });
-
-
-    //   });
-
-
-    // Load nav.xml for navigation links
-    // fetch('/dic/nav.xml')
-    //     .then(response => response.text())
-    //     .then(data => {
-    //         const parser = new DOMParser();
-    //         const xmlDoc = parser.parseFromString(data, "text/xml");
-
-    //         // Update the navigation links based on the selected language
-    //         const navMenu = document.getElementById('nav-menu');
-    //         navMenu.innerHTML = '';  // Clear any existing links
-    //         const navLinks = ['index', 'about', 'services', 'products', 'edge', 'investment', 'partnership', 'contact'];
-    //         navLinks.forEach(link => {
-    //             const navItem = document.createElement('a');
-    //             navItem.href = `${link}.html`;
-    //             navItem.innerText = xmlDoc.querySelector(`entry[key="${link}"] > ${language}`).textContent;
-    //             navMenu.appendChild(navItem);
-    //         });
-    //     });
   }
 
   function setLanguage(lang) {
     language = lang;
     localStorage.setItem('language', lang); // Save language preference
     loadDictionary();
+    
+    // 更新语言按钮样式
+    document.getElementById('btn-en').style.fontWeight = lang === 'en' ? 'bold' : 'normal';
+    document.getElementById('btn-zh').style.fontWeight = lang === 'zh' ? 'bold' : 'normal';
   }
 
   // Load content when the page loads
-  window.onload = loadDictionary;
+  window.onload = function() {
+    loadDictionary();
+    // 设置初始按钮样式
+    document.getElementById('btn-en').style.fontWeight = language === 'en' ? 'bold' : 'normal';
+    document.getElementById('btn-zh').style.fontWeight = language === 'zh' ? 'bold' : 'normal';
+  };
 </script>
 
 <style>
   button {
     cursor: pointer;
+    padding: 5px 10px;
+    border: none;
+    margin: 0 5px;
+  }
+  
+  button:hover {
+    background-color: #1a1a1a !important;
+  }
+  
+  /* 移除导航链接悬停动画 */
+  .nav-link:hover, .footer-link:hover {
+    transform: none !important;
+    transition: none !important;
   }
 
   /* Fade-in animation */
